@@ -254,6 +254,15 @@ body {
 
 .state-msg { font-family: var(--font-mono); font-size: 12px; color: var(--c-mid); padding: 40px 0; letter-spacing: 0.06em; }
 
+/* HEADLINE STAR — optional, one story per week */
+.btn-star { border-color: var(--c-rule); color: var(--c-mid); font-size: 10px; padding: 4px 10px; }
+.btn-star:hover { border-color: var(--c-ink); color: var(--c-ink); }
+.btn-star.on { border-color: var(--c-ink); background: var(--c-ink); color: white; }
+.item.is-headline { box-shadow: inset 3px 0 0 var(--c-ink); }
+.item.is-headline .item-num { padding-left: 8px; }
+.headline-status { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--c-mid); padding: 10px 0 0; }
+.headline-status b { font-weight: 400; color: var(--c-ink); }
+
 /* MOVE BETWEEN COLUMNS */
 .item-move { display: inline-flex; align-items: center; gap: 6px; font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--c-mid); margin-left: 6px; }
 .item-move select, .add-row select {
@@ -355,6 +364,8 @@ body {
       <button class="btn btn-undo" onclick="hideManual()" style="margin-left:6px">Cancel</button>
     </div>
   </section>
+
+  <div class="headline-status" id="headline-status"></div>
 
   <nav class="strand-nav">
     <button class="strand-tab active" data-strand="a" style="--strand-color: var(--c-strand-a)" onclick="switchTab('a',this)">
@@ -508,7 +519,7 @@ function switchTab(strand, btn) {
 // ============================================================
 // RENDER
 // ============================================================
-function renderAll() { ['a','b','c'].forEach(renderStrand); updateCounts(); }
+function renderAll() { ['a','b','c'].forEach(renderStrand); updateCounts(); showHeadlineStatus(); }
 
 function renderStrand(strand) {
   const list  = document.getElementById('list-' + strand);
@@ -520,11 +531,11 @@ function renderStrand(strand) {
   }
 
   list.innerHTML = items.map((item, i) => `
-    <article class="item status-${item.status}" id="item-${strand}-${i}">
+    <article class="item status-${item.status}${item.featured ? ' is-headline' : ''}" id="item-${strand}-${i}">
       <div class="item-num">0${i+1}</div>
       <div>
         ${safeUrl(item.image) ? `<div class="item-image"><img src="${esc(safeUrl(item.image))}" alt="" loading="lazy" onerror="this.parentElement.style.display='none'"></div>` : ''}
-        <div class="item-source">${esc(item.source)}${item.manual ? '<span class="item-flag">Added by hand</span>' : ''}</div>
+        <div class="item-source">${esc(item.source)}${item.manual ? '<span class="item-flag">Added by hand</span>' : ''}${item.featured ? '<span class="item-flag">Headline</span>' : ''}</div>
         <h2 class="item-headline">${esc(item.headline)}</h2>
         <p class="item-summary">${esc(item.summary)}</p>
         ${safeUrl(item.url) ? `<div class="item-url"><a href="${esc(safeUrl(item.url))}" target="_blank" rel="noopener">${esc(item.url)}</a></div>` : ''}
@@ -534,6 +545,8 @@ function renderStrand(strand) {
             <button class="btn btn-reject"  onclick="setItemStatus('${strand}',${i},'rejected')">Remove</button>
           ` : `
             <button class="btn btn-undo" onclick="setItemStatus('${strand}',${i},'pending')">Undo</button>
+            ${item.status === 'approved' ? `<button class="btn btn-star${item.featured ? ' on' : ''}" onclick="toggleHeadline('${strand}',${i})"
+              title="Show this story as the week's headline, above the columns">${item.featured ? '★ Headline' : '☆ Make headline'}</button>` : ''}
           `}
           <label class="item-move">Column
             <select onchange="moveItem('${strand}',${i},this.value)">
@@ -548,9 +561,39 @@ function renderStrand(strand) {
 
 function setItemStatus(strand, i, status) {
   draft[strand][i].status = status;
+  if (status !== 'approved') delete draft[strand][i].featured;   // only approved stories can be the headline
   saveDraftToStorage();
   renderStrand(strand);
   updateCounts();
+  showHeadlineStatus();
+}
+
+// ============================================================
+// HEADLINE — optional. Star one approved story to show it above
+// the columns for this week; star it again to remove it. Starring
+// another story moves the star. Leave it off in a weaker week.
+// ============================================================
+function toggleHeadline(strand, i) {
+  const item = draft[strand][i];
+  const turnOn = !item.featured;
+  ['a','b','c'].forEach(s => (draft[s] || []).forEach(x => delete x.featured));
+  if (turnOn) item.featured = true;
+  saveDraftToStorage();
+  renderAll();
+  showHeadlineStatus();
+  setStatus(turnOn
+    ? `“${item.headline}” is this week's headline. Publish to update the site.`
+    : 'No headline this week — all stories stay in their columns.', 'success');
+}
+
+function showHeadlineStatus() {
+  const el = document.getElementById('headline-status');
+  if (!el) return;
+  let found = null;
+  ['a','b','c'].forEach(s => (draft[s] || []).forEach(x => { if (x.featured && x.status === 'approved') found = x; }));
+  el.innerHTML = found
+    ? `Headline: <b>${esc(found.headline)}</b>`
+    : 'Headline: none — optional. Star an approved story to use one.';
 }
 
 // ============================================================
