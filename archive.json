@@ -1,5 +1,95 @@
 [
   {
+    "weekOf": "2026-11-23",
+    "a": [
+      {
+        "source": "Creative Bloq",
+        "headline": "It's not meant to replace your creativity: Adobe's AI pitch hasn't changed in two years, but the tools have",
+        "summary": "Adobe continues to frame its AI tools as creative assistants rather than replacements, but two years on the actual capabilities have shifted significantly. As a design student, this is a useful reality check on how the industry rhetoric around AI compares to what the tools now actually do in practice.",
+        "url": "https://www.creativebloq.com/features/its-not-meant-to-replace-your-creativity-adobes-ai-pitch-hasnt-changed-in-two-years-but-the-tools-have",
+        "image": "https://cdn.mos.cms.futurecdn.net/uuAGGWst5eFVLY3Lmk8zKT-1920-80.jpg",
+        "date": "22 Nov",
+        "status": "approved"
+      },
+      {
+        "source": "Creative Boom",
+        "headline": "It's official: creatives are using AI daily, but most aren't making extra money from it",
+        "summary": "Envato surveyed over 1,000 creatives and found that daily AI use is now routine across the industry, yet financial gains remain elusive and clients are often kept in the dark. For design students entering the profession, this paints a candid picture of how AI is actually embedded in studio workflows right now.",
+        "url": "https://www.creativeboom.com/insight/its-official-creatives-are-using-ai-daily-but-theyre-not-making-extra-money/",
+        "image": "https://media.creativeboom.com/08df3052-d629-45cc-bde3-eb5ab6471980/conversions/15913ef8205a07a7a15667f248d897d775904c6c-medium.webp",
+        "date": "19 Nov",
+        "status": "approved"
+      },
+      {
+        "source": "Creative Bloq",
+        "headline": "GTA 6 is proof that human creativity is still the most impressive technology we have",
+        "summary": "The release of GTA VI has prompted a wider conversation about the irreplaceable value of human craft, from animating a character opening a door with her hip to building an entire fictional city from real cultural references. For motion and game design students, it is a timely argument for the depth that only sustained human creative labour can produce.",
+        "url": "https://www.creativebloq.com/news/gta-6-is-proof-that-human-creativity-is-still-the-most-impressive-technology-we-have",
+        "image": "https://cdn.mos.cms.futurecdn.net/AQZ7LCHB3skKwP5viMdmyi-1920-80.jpg",
+        "date": "22 Nov",
+        "status": "approved"
+      }
+    ],
+    "b": [
+      {
+        "source": "Grist",
+        "headline": "Data centers' electricity use is soaring — especially in these states",
+        "summary": "A new analysis reveals that data centres now consume around 2 percent of all US electricity, with some states carrying a far heavier burden as AI infrastructure scales rapidly. The piece puts hard numbers on the energy cost of the AI tools design students use every day, making the abstract environmental argument concrete.",
+        "url": "https://grist.org/energy/data-centers-use-2-of-us-electricity-in-some-states-the-share-is-far-higher/",
+        "image": "https://grist.org/wp-content/uploads/2026/11/dc-state-share-apple-news.png",
+        "date": "20 Nov",
+        "status": "approved"
+      },
+      {
+        "source": "Grist",
+        "headline": "Even the good guys of AI are locking in fossil fuels",
+        "summary": "Anthropic, widely regarded as one of the more ethically minded AI companies, has been found to be deepening reliance on fossil fuel energy sources as it scales its infrastructure following a 1.5 trillion dollar valuation. This is essential reading for design students who want to understand the environmental contradictions embedded in the generative tools they use.",
+        "url": "https://grist.org/accountability/anthropic-alignment-ai-fossil-fuels-climate-change/",
+        "image": "https://grist.org/wp-content/uploads/2026/11/Gas-plant-ohio.jpg?quality=75&strip=all&w=768",
+        "date": "19 Nov",
+        "status": "approved"
+      },
+      {
+        "source": "The Guardian AI",
+        "headline": "Datacentre bosses met Australian state premiers and ministers almost 120 times in three years, analysis finds",
+        "summary": "An investigation has found that data centre executives have had extensive and largely opaque access to senior government figures as AI infrastructure expansion accelerates across Australia. It reveals the political lobbying machinery behind decisions about where energy-hungry AI facilities get built and who bears the cost.",
+        "url": "https://www.theguardian.com/australia-news/2026/nov/23/datacentre-bosses-met-australian-state-premiers-and-ministers-almost-120-times-in-three-years-analysis-finds",
+        "image": "https://i.guim.co.uk/img/media/7c9ca8255b51e9604fa64118322f08bb4d19c764/475_0_3640_2912/master/3640.jpg?width=1200&quality=85&auto=format&fit=max",
+        "date": "22 Nov",
+        "status": "approved"
+      }
+    ],
+    "c": [
+      {
+        "source": "The Guardian AI",
+        "headline": "Dapper Liam and Noel, experimental Björk, and Bowie cuddling himself: Rankin reveals his never-before-seen shots of the stars",
+        "summary": "Renowned photographer Rankin describes his experiments with AI as producing results he found disgusting, and has returned emphatically to analogue photographic practice with a new book of contact sheets. His public rejection of AI aesthetics in favour of the unmediated energy of film is a compelling statement from one of the industry's most prominent image-makers.",
+        "url": "https://www.theguardian.com/artanddesign/2026/nov/23/rankin-photographer-interview-contact-david-bowie-oasis",
+        "image": "https://i.guim.co.uk/img/media/0ea2ef6c794663a88261eeaa216cc1c9f547aa65/154_3_2211_1768/master/2211.jpg?width=1200&quality=85&auto=format&fit=max",
+        "date": "23 Nov",
+        "status": "approved"
+      },
+      {
+        "source": "Motionographer",
+        "headline": "The Long Way to I Do: A Porsche Love Story, Hand-Painted Frame by Frame",
+        "summary": "Director Em Cooper hand-painted every frame of a film for Porsche, transforming a documentary subject into a moving oil painting through entirely manual means. At a moment when AI-generated animation is proliferating, this project is a deliberate and powerful argument for the expressive weight of slow, embodied craft.",
+        "url": "https://motionographer.com/news/porsche-the-long-way-to-i-do-em-cooper-tonic-dna/",
+        "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/11/porsche-the-long-way-to-i-do-film-still.png?fit=700%2C392&ssl=1",
+        "date": "19 Nov",
+        "status": "approved"
+      },
+      {
+        "source": "Print Magazine",
+        "headline": "The Daily Heller: What is Portraiture in Digital Space?",
+        "summary": "Steven Heller examines a body of work called Enter The Machine that expands portraiture to encompass digital entities such as files, folders, and programmes, raising urgent questions about identity, representation, and what it means to depict a subject in an age of algorithmic image-making. For visual communication students, it opens a productive critical space between traditional portraiture and the new ontology of machine-generated likenesses.",
+        "url": "https://www.printmag.com/daily-heller/the-daily-heller-what-is-portraiture-digital/",
+        "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/11/snowden-archive.gif?resize=1000%2C1000&ssl=1",
+        "date": "16 Nov",
+        "status": "approved"
+      }
+    ]
+  },
+  {
     "weekOf": "2026-11-16",
     "a": [
       {
