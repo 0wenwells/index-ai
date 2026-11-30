@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T10:14:00.377Z",
+  "lastUpdated": "2026-11-30T10:34:14.002Z",
   "a": [
     {
       "source": "Print Magazine",
@@ -8,7 +8,8 @@
       "url": "https://www.printmag.com/design-events-conferences/adobes-eric-snowden-on-how-ai-is-changing-the-way-designers-work/",
       "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/11/Eric_Snowden_Headshot.jpg?resize=1000%2C667&quality=89&ssl=1",
       "date": "25 Nov",
-      "status": "approved"
+      "status": "approved",
+      "featured": true
     },
     {
       "source": "Creative Review",
