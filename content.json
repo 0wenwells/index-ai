@@ -1,65 +1,92 @@
 {
-  "lastUpdated": "2026-11-30T10:34:14.002Z",
+  "lastUpdated": "2026-12-07T11:43:59.527Z",
   "a": [
     {
-      "source": "Print Magazine",
-      "headline": "Adobe's Eric Snowden on How AI Is Changing the Way Designers Work",
-      "summary": "Adobe's Eric Snowden reflects on the live reactions at Adobe MAX and how AI tools are reshaping designer workflows in real time. This is essential reading for understanding how the industry's dominant software platform is repositioning AI as a core part of creative practice.",
-      "url": "https://www.printmag.com/design-events-conferences/adobes-eric-snowden-on-how-ai-is-changing-the-way-designers-work/",
-      "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/11/Eric_Snowden_Headshot.jpg?resize=1000%2C667&quality=89&ssl=1",
-      "date": "25 Nov",
+      "source": "Dezeen",
+      "headline": "Pressures of AI will make those who are truly creative more valuable says Norman Foster",
+      "summary": "Norman Foster argues that as AI drives creative output toward homogeneity, designers with genuine originality will become increasingly rare and sought after. This is a sharp provocation for design students to consider what distinctive creative thinking looks like in a world of AI-generated conformity.",
+      "url": "https://www.dezeen.com/2026/12/07/norman-foster-ai-artificial-intelligence-dezeen-awards/",
+      "image": "https://static-2026.dezeen.com/uploads/2026/12/norman-foster-artificial-intelligence-creative-conformity-speech_dezeen_2364_col_3-1024x1024.jpg",
+      "date": "7 Dec",
       "status": "approved",
       "featured": true
     },
     {
-      "source": "Creative Review",
-      "headline": "Rob Reilly on the power of human creativity in an AI world",
-      "summary": "WPP Chief Creative Officer Rob Reilly argues that while AI is a powerful tool, distinctly human creative thinking will remain the differentiator for brands. The piece offers a senior industry perspective on where AI fits within large-scale creative production.",
-      "url": "https://www.creativereview.co.uk/rob-reilly-wpp-human-creativity-ai-world/",
-      "image": "https://d3e341ktepti6g.cloudfront.net/uploads/2026/11/KitKat-Heist.jpg",
-      "date": "26 Nov",
+      "source": "Creative Boom",
+      "headline": "When we asked creative leaders for their 2027 predictions, they all came up with the same answer",
+      "summary": "Senior creatives and studio founders across the industry are converging on the same view about where AI is taking the profession over the next year. Reading this will help you understand how working designers are actively repositioning their practice in response to automation.",
+      "url": "https://www.creativeboom.com/insight/when-we-asked-creative-leaders-for-their-2027-predictions-they-all-came-up-with-the-same-answer/",
+      "image": "",
+      "date": "7 Dec",
       "status": "approved"
     },
     {
-      "source": "Creative Bloq",
-      "headline": "ChatGPT's optical illusion ads give the wrong message about AI",
-      "summary": "A critical look at ChatGPT's latest advertising campaign, which critics argue misrepresents what AI actually does and how it relates to human creativity. For design students thinking about AI communication and visual rhetoric, this is a timely case study in how tech brands sell themselves.",
-      "url": "https://www.creativebloq.com/news/chatgpts-optical-illusion-ads-give-the-wrong-message-about-ai",
-      "image": "https://cdn.mos.cms.futurecdn.net/uMYHU2TaWYQZqbx3WKsejJ-1920-80.jpg",
-      "date": "30 Nov",
+      "source": "Wired",
+      "headline": "Tidal Is Building a Safe Haven From AI Music Slop",
+      "summary": "Tidal is removing 29 million AI-generated tracks from its platform and banning future uploads, in a direct move to protect human artists and listener experience. This raises urgent questions for visual and motion designers about how creative platforms across all disciplines might police AI-generated content.",
+      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+      "image": "https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/master/pass/GettyImages-1245691514.jpg",
+      "date": "6 Dec",
+      "status": "approved"
+    },
+    {
+      "source": "Motionographer",
+      "headline": "Somebody Still Has to Say Cut!",
+      "summary": "In this Motionographer column, Pickbrain founder Federico Masini examines the growing tension between directors like Guillermo del Toro who resist AI and those who embrace it, arguing that human directorial judgment remains irreplaceable. Motion design students will find this a useful frame for thinking about where creative authority sits as AI tools become standard on production pipelines.",
+      "url": "https://motionographer.com/2026/12/01/somebody-still-has-to-say-cut/",
+      "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/11/somebody-still-has-to-say-cut-cover.jpg?fit=700%2C394&quality=89&ssl=1",
+      "date": "1 Dec",
       "status": "approved"
     }
   ],
   "b": [
     {
-      "source": "MIT Tech Review",
-      "headline": "How data centers are driving a US natural-gas boom",
-      "summary": "AI infrastructure demand is now a primary driver of new natural gas power plant construction across the United States, with consequences that will outlast any single AI product cycle. This piece puts hard numbers to the fossil fuel dependency that underpins every generative tool you use.",
-      "url": "https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants/",
-      "image": "",
-      "date": "25 Nov",
+      "source": "The Guardian AI",
+      "headline": "As datacentres multiply, so does the peoples anger. The rebellion I witnessed is just the start",
+      "summary": "John Harris reports from a small village in Fife where residents are organising against a planned data centre, describing a growing grassroots movement that connects AI infrastructure expansion to electricity consumption, landscape destruction, and community harm. For design students using generative tools daily, this is a direct reminder that every prompt carries a physical footprint somewhere.",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence",
+      "image": "https://i.guim.co.uk/img/media/0065990be3e657372339ed63867291dca320bb5b/0_0_5000_4000/master/5000.jpg?width=1200&quality=85&auto=format&fit=max",
+      "date": "6 Dec",
+      "status": "approved"
+    },
+    {
+      "source": "Creative Review",
+      "headline": "How design is reflecting our changing attitude to nature",
+      "summary": "Creative Review examines how the AI-driven push toward the digital is paradoxically making designers and brands lean harder into nature-based aesthetics, as audiences increasingly crave the tactile and the organic. This piece frames the environmental conversation not just as infrastructure but as a cultural and aesthetic reaction playing out in live briefs.",
+      "url": "https://www.creativereview.co.uk/designing-for-nature-brazilian-amazon-la28-identity/",
+      "image": "https://d3e341ktepti6g.cloudfront.net/uploads/2026/11/Amazonia-Nova-Marca-ilustracao-1.jpg",
+      "date": "7 Dec",
       "status": "approved"
     }
   ],
   "c": [
     {
-      "source": "It's Nice That",
-      "headline": "Offcuts, amongst other things, wants you to stop doomscrolling",
-      "summary": "Offcuts is a print-only magazine dedicated to process and untold stories from design culture, positioning itself as a deliberate alternative to the endless scroll of digital content. Its insistence on physical matter as the sole format is a quiet but pointed act of resistance against algorithmic media consumption.",
-      "url": "https://www.itsnicethat.com/articles/offcuts-magazine-publication-sponsored-content-251126",
-      "image": "",
-      "date": "25 Nov",
+      "source": "The Guardian AI",
+      "headline": "Stab in the back: Sellers close shops on Etsy in key Christmas period over new AI policy",
+      "summary": "Independent makers and small creative businesses are shutting their Etsy shops during the most profitable trading period of the year to protest a new policy that could allow their handmade imagery to be used for AI training. This is a live and financially costly act of resistance from exactly the kind of independent creative community that design students are entering.",
+      "url": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy",
+      "image": "https://i.guim.co.uk/img/media/c717b22b295c8cd9ac9f414fe76eeead52245385/36_26_4024_3221/master/4024.jpg?width=1200&quality=85&auto=format&fit=max",
+      "date": "6 Dec",
       "status": "approved"
     },
     {
-      "source": "The Guardian AI",
-      "headline": "Blanchett, Winslet and McKellen call for action against malicious AI deepfakes",
-      "summary": "Major actors have signed an open letter demanding personality rights to protect their voice and likeness from AI-generated deepfakes. This has direct relevance for motion designers and visual communicators working in moving image, where synthetic likenesses are becoming a live legal and ethical issue.",
-      "url": "https://www.theguardian.com/technology/2026/nov/30/blanchett-winslet-mckellen-action-against-ai-deepfakes",
-      "image": "https://i.guim.co.uk/img/media/0d266513222ceac3ae77953bdefe16489049abb0/0_0_5000_4000/master/5000.jpg?width=1200&quality=85&auto=format&fit=max",
-      "date": "30 Nov",
+      "source": "Motionographer",
+      "headline": "Zehao Tara Hou: The 70 Deadly Sins of the 21st Century",
+      "summary": "Animator Zehao Tara Hou catalogs seven new contemporary sins including Scrolling and Malblooming in a hand-drawn animated field guide that uses craft and wit to critique digital-age behaviour. The deliberate choice of hand-drawn animation as the medium for this critique makes the work itself a form of resistance to algorithmic aesthetics.",
+      "url": "https://motionographer.com/quickie/zehao-tara-hou-the-70-deadly-sins-of-the-21st-century/",
+      "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/the-70-deadly-sins-of-the-21st-century-06.jpg?fit=700%2C394&quality=89&ssl=1",
+      "date": "4 Dec",
+      "status": "approved"
+    },
+    {
+      "source": "Creative Boom",
+      "headline": "Lola Dupre makes a building twist like a ribbon, using nothing but paper and scissors",
+      "summary": "Self-taught artist Lola Dupre creates intricate, surreal collages entirely by hand, cutting and rebuilding photographs into distorted architectural and figurative forms without any digital tools. In a moment when AI image generation is normalising effortless visual surrealism, her labour-intensive practice is a pointed reminder of what sustained physical attention produces.",
+      "url": "https://www.creativeboom.com/inspiration/lola-dupre-makes-a-building-twist-like-a-ribbon-using-nothing-but-paper-and-scissors/",
+      "image": "https://media.creativeboom.com/78aa5426-3062-4638-a345-4eb4499b955c/conversions/b63766e1f53dac6d96da4d224d92b7c45a86961e-medium.webp",
+      "date": "3 Dec",
       "status": "approved"
     }
   ],
-  "weekOf": "2026-11-30"
+  "weekOf": "2026-12-07"
 }
