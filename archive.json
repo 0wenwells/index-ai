@@ -1,5 +1,69 @@
 [
   {
+    "weekOf": "2026-11-30",
+    "a": [
+      {
+        "source": "Print Magazine",
+        "headline": "Adobe's Eric Snowden on How AI Is Changing the Way Designers Work",
+        "summary": "Adobe's Eric Snowden reflects on the live reactions at Adobe MAX and how AI tools are reshaping designer workflows in real time. This is essential reading for understanding how the industry's dominant software platform is repositioning AI as a core part of creative practice.",
+        "url": "https://www.printmag.com/design-events-conferences/adobes-eric-snowden-on-how-ai-is-changing-the-way-designers-work/",
+        "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/11/Eric_Snowden_Headshot.jpg?resize=1000%2C667&quality=89&ssl=1",
+        "date": "25 Nov",
+        "status": "approved",
+        "featured": true
+      },
+      {
+        "source": "Creative Review",
+        "headline": "Rob Reilly on the power of human creativity in an AI world",
+        "summary": "WPP Chief Creative Officer Rob Reilly argues that while AI is a powerful tool, distinctly human creative thinking will remain the differentiator for brands. The piece offers a senior industry perspective on where AI fits within large-scale creative production.",
+        "url": "https://www.creativereview.co.uk/rob-reilly-wpp-human-creativity-ai-world/",
+        "image": "https://d3e341ktepti6g.cloudfront.net/uploads/2026/11/KitKat-Heist.jpg",
+        "date": "26 Nov",
+        "status": "approved"
+      },
+      {
+        "source": "Creative Bloq",
+        "headline": "ChatGPT's optical illusion ads give the wrong message about AI",
+        "summary": "A critical look at ChatGPT's latest advertising campaign, which critics argue misrepresents what AI actually does and how it relates to human creativity. For design students thinking about AI communication and visual rhetoric, this is a timely case study in how tech brands sell themselves.",
+        "url": "https://www.creativebloq.com/news/chatgpts-optical-illusion-ads-give-the-wrong-message-about-ai",
+        "image": "https://cdn.mos.cms.futurecdn.net/uMYHU2TaWYQZqbx3WKsejJ-1920-80.jpg",
+        "date": "30 Nov",
+        "status": "approved"
+      }
+    ],
+    "b": [
+      {
+        "source": "MIT Tech Review",
+        "headline": "How data centers are driving a US natural-gas boom",
+        "summary": "AI infrastructure demand is now a primary driver of new natural gas power plant construction across the United States, with consequences that will outlast any single AI product cycle. This piece puts hard numbers to the fossil fuel dependency that underpins every generative tool you use.",
+        "url": "https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants/",
+        "image": "",
+        "date": "25 Nov",
+        "status": "approved"
+      }
+    ],
+    "c": [
+      {
+        "source": "It's Nice That",
+        "headline": "Offcuts, amongst other things, wants you to stop doomscrolling",
+        "summary": "Offcuts is a print-only magazine dedicated to process and untold stories from design culture, positioning itself as a deliberate alternative to the endless scroll of digital content. Its insistence on physical matter as the sole format is a quiet but pointed act of resistance against algorithmic media consumption.",
+        "url": "https://www.itsnicethat.com/articles/offcuts-magazine-publication-sponsored-content-251126",
+        "image": "",
+        "date": "25 Nov",
+        "status": "approved"
+      },
+      {
+        "source": "The Guardian AI",
+        "headline": "Blanchett, Winslet and McKellen call for action against malicious AI deepfakes",
+        "summary": "Major actors have signed an open letter demanding personality rights to protect their voice and likeness from AI-generated deepfakes. This has direct relevance for motion designers and visual communicators working in moving image, where synthetic likenesses are becoming a live legal and ethical issue.",
+        "url": "https://www.theguardian.com/technology/2026/nov/30/blanchett-winslet-mckellen-action-against-ai-deepfakes",
+        "image": "https://i.guim.co.uk/img/media/0d266513222ceac3ae77953bdefe16489049abb0/0_0_5000_4000/master/5000.jpg?width=1200&quality=85&auto=format&fit=max",
+        "date": "30 Nov",
+        "status": "approved"
+      }
+    ]
+  },
+  {
     "weekOf": "2026-11-23",
     "a": [
       {
