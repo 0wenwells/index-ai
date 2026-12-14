@@ -1,5 +1,96 @@
 [
   {
+    "weekOf": "2026-12-07",
+    "a": [
+      {
+        "source": "Dezeen",
+        "headline": "Pressures of AI will make those who are truly creative more valuable says Norman Foster",
+        "summary": "Norman Foster argues that as AI drives creative output toward homogeneity, designers with genuine originality will become increasingly rare and sought after. This is a sharp provocation for design students to consider what distinctive creative thinking looks like in a world of AI-generated conformity.",
+        "url": "https://www.dezeen.com/2026/12/07/norman-foster-ai-artificial-intelligence-dezeen-awards/",
+        "image": "https://static-2026.dezeen.com/uploads/2026/12/norman-foster-artificial-intelligence-creative-conformity-speech_dezeen_2364_col_3-1024x1024.jpg",
+        "date": "7 Dec",
+        "status": "approved",
+        "featured": true
+      },
+      {
+        "source": "Creative Boom",
+        "headline": "When we asked creative leaders for their 2027 predictions, they all came up with the same answer",
+        "summary": "Senior creatives and studio founders across the industry are converging on the same view about where AI is taking the profession over the next year. Reading this will help you understand how working designers are actively repositioning their practice in response to automation.",
+        "url": "https://www.creativeboom.com/insight/when-we-asked-creative-leaders-for-their-2027-predictions-they-all-came-up-with-the-same-answer/",
+        "image": "",
+        "date": "7 Dec",
+        "status": "approved"
+      },
+      {
+        "source": "Wired",
+        "headline": "Tidal Is Building a Safe Haven From AI Music Slop",
+        "summary": "Tidal is removing 29 million AI-generated tracks from its platform and banning future uploads, in a direct move to protect human artists and listener experience. This raises urgent questions for visual and motion designers about how creative platforms across all disciplines might police AI-generated content.",
+        "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+        "image": "https://media.wired.com/photos/6b12ed5d1894440aea0bcfeb/master/pass/GettyImages-1245691514.jpg",
+        "date": "6 Dec",
+        "status": "approved"
+      },
+      {
+        "source": "Motionographer",
+        "headline": "Somebody Still Has to Say Cut!",
+        "summary": "In this Motionographer column, Pickbrain founder Federico Masini examines the growing tension between directors like Guillermo del Toro who resist AI and those who embrace it, arguing that human directorial judgment remains irreplaceable. Motion design students will find this a useful frame for thinking about where creative authority sits as AI tools become standard on production pipelines.",
+        "url": "https://motionographer.com/2026/12/01/somebody-still-has-to-say-cut/",
+        "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/11/somebody-still-has-to-say-cut-cover.jpg?fit=700%2C394&quality=89&ssl=1",
+        "date": "1 Dec",
+        "status": "approved"
+      }
+    ],
+    "b": [
+      {
+        "source": "The Guardian AI",
+        "headline": "As datacentres multiply, so does the peoples anger. The rebellion I witnessed is just the start",
+        "summary": "John Harris reports from a small village in Fife where residents are organising against a planned data centre, describing a growing grassroots movement that connects AI infrastructure expansion to electricity consumption, landscape destruction, and community harm. For design students using generative tools daily, this is a direct reminder that every prompt carries a physical footprint somewhere.",
+        "url": "https://www.theguardian.com/commentisfree/2026/dec/06/datacentres-rebellion-fife-scotland-slough-artificial-intelligence",
+        "image": "https://i.guim.co.uk/img/media/0065990be3e657372339ed63867291dca320bb5b/0_0_5000_4000/master/5000.jpg?width=1200&quality=85&auto=format&fit=max",
+        "date": "6 Dec",
+        "status": "approved"
+      },
+      {
+        "source": "Creative Review",
+        "headline": "How design is reflecting our changing attitude to nature",
+        "summary": "Creative Review examines how the AI-driven push toward the digital is paradoxically making designers and brands lean harder into nature-based aesthetics, as audiences increasingly crave the tactile and the organic. This piece frames the environmental conversation not just as infrastructure but as a cultural and aesthetic reaction playing out in live briefs.",
+        "url": "https://www.creativereview.co.uk/designing-for-nature-brazilian-amazon-la28-identity/",
+        "image": "https://d3e341ktepti6g.cloudfront.net/uploads/2026/11/Amazonia-Nova-Marca-ilustracao-1.jpg",
+        "date": "7 Dec",
+        "status": "approved"
+      }
+    ],
+    "c": [
+      {
+        "source": "The Guardian AI",
+        "headline": "Stab in the back: Sellers close shops on Etsy in key Christmas period over new AI policy",
+        "summary": "Independent makers and small creative businesses are shutting their Etsy shops during the most profitable trading period of the year to protest a new policy that could allow their handmade imagery to be used for AI training. This is a live and financially costly act of resistance from exactly the kind of independent creative community that design students are entering.",
+        "url": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy",
+        "image": "https://i.guim.co.uk/img/media/c717b22b295c8cd9ac9f414fe76eeead52245385/36_26_4024_3221/master/4024.jpg?width=1200&quality=85&auto=format&fit=max",
+        "date": "6 Dec",
+        "status": "approved"
+      },
+      {
+        "source": "Motionographer",
+        "headline": "Zehao Tara Hou: The 70 Deadly Sins of the 21st Century",
+        "summary": "Animator Zehao Tara Hou catalogs seven new contemporary sins including Scrolling and Malblooming in a hand-drawn animated field guide that uses craft and wit to critique digital-age behaviour. The deliberate choice of hand-drawn animation as the medium for this critique makes the work itself a form of resistance to algorithmic aesthetics.",
+        "url": "https://motionographer.com/quickie/zehao-tara-hou-the-70-deadly-sins-of-the-21st-century/",
+        "image": "https://i0.wp.com/motionographer.com/wp-content/uploads/2026/12/the-70-deadly-sins-of-the-21st-century-06.jpg?fit=700%2C394&quality=89&ssl=1",
+        "date": "4 Dec",
+        "status": "approved"
+      },
+      {
+        "source": "Creative Boom",
+        "headline": "Lola Dupre makes a building twist like a ribbon, using nothing but paper and scissors",
+        "summary": "Self-taught artist Lola Dupre creates intricate, surreal collages entirely by hand, cutting and rebuilding photographs into distorted architectural and figurative forms without any digital tools. In a moment when AI image generation is normalising effortless visual surrealism, her labour-intensive practice is a pointed reminder of what sustained physical attention produces.",
+        "url": "https://www.creativeboom.com/inspiration/lola-dupre-makes-a-building-twist-like-a-ribbon-using-nothing-but-paper-and-scissors/",
+        "image": "https://media.creativeboom.com/78aa5426-3062-4638-a345-4eb4499b955c/conversions/b63766e1f53dac6d96da4d224d92b7c45a86961e-medium.webp",
+        "date": "3 Dec",
+        "status": "approved"
+      }
+    ]
+  },
+  {
     "weekOf": "2026-11-30",
     "a": [
       {
