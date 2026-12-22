@@ -1,5 +1,78 @@
 [
   {
+    "weekOf": "2026-12-14",
+    "a": [
+      {
+        "source": "Design Week",
+        "headline": "Machines have no fear: Judgement and accountability remain ours",
+        "summary": "A veteran designer argues that while AI can generate and iterate at scale, the human capacity for judgement, fear of failure, and accountability is what separates creative direction from mere output. For design students, this is a sharp reminder that your critical eye is not a soft skill but your core professional value.",
+        "url": "https://www.designweek.co.uk/machines-have-no-fear-judgement-and-accountability-remain-ours/",
+        "image": "https://d3faj0w6aqatyx.cloudfront.net/uploads/2026/12/shutterstock_1920244544.jpg",
+        "date": "14 Dec",
+        "status": "approved"
+      },
+      {
+        "source": "Design Week",
+        "headline": "A designer should know their tools",
+        "summary": "The New York Times banning Photoshop 2027 for contributors due to its generative AI functions has reignited debate about where the line sits between tool use and editorial integrity in professional image-making. This piece is essential reading for anyone navigating the blurred boundary between photographic authenticity and AI-assisted editing in a commercial context.",
+        "url": "https://www.designweek.co.uk/a-designer-should-know-their-tools/",
+        "image": "https://d3faj0w6aqatyx.cloudfront.net/uploads/2026/12/shutterstock_143817628-e1796919651542.jpg",
+        "date": "11 Dec",
+        "status": "approved"
+      },
+      {
+        "source": "Creative Bloq",
+        "headline": "I fear for the future of Adobe and Canva, and here's why",
+        "summary": "This opinion piece examines how the rapid integration of AI into both professional and consumer design platforms is destabilising the software ecosystem that most designers currently depend on. If you are building a practice around these tools, understanding the structural pressures reshaping them is not optional.",
+        "url": "https://www.creativebloq.com/news/i-fear-for-the-future-of-adobe-and-canva-and-heres-why",
+        "image": "https://cdn.mos.cms.futurecdn.net/UP8Dj8q9N9qfY99RY8iSDj-1920-80.jpg",
+        "date": "12 Dec",
+        "status": "approved"
+      }
+    ],
+    "b": [
+      {
+        "source": "Grist",
+        "headline": "Hyperscaler: Our 2026 word of the year is all about data centers",
+        "summary": "Grist names hyperscaler its word of the year, tracking how massive electricity-consuming data centres have reshaped land use, energy grids, and even vocabulary in 2026. For design students using generative tools daily, this is a direct line between your creative workflow and the physical infrastructure consuming unprecedented resources.",
+        "url": "https://grist.org/language/hyperscaler-2026-year-end-ai-data-centers-snow-eaters/",
+        "image": "https://grist.org/wp-content/uploads/2025/12/woty-2025-merged2.png?quality=75&strip=all&w=768",
+        "date": "10 Dec",
+        "status": "approved"
+      },
+      {
+        "source": "The Guardian AI",
+        "headline": "Frontier AI companies are running a mafia-style protection racket - we need urgent government action now",
+        "summary": "Former Australian chief scientist Alan Finkel argues that the largest AI companies have created a dependency loop in which governments and citizens have little choice but to accept their terms, including the environmental costs they externalise. For design students, this op-ed reframes the ethics of platform reliance as a structural political question, not just a personal one.",
+        "url": "https://www.theguardian.com/commentisfree/2026/dec/14/ai-companies-running-mafia-style-protection-racket-we-need-urgent-government-action-now-australia-cyberattacks",
+        "image": "https://i.guim.co.uk/img/media/c0aac45b57e67a2c562f39beeb39c46239c4466e/837_0_5646_4517/master/5646.jpg?width=1200&quality=85&auto=format&fit=max",
+        "date": "14 Dec",
+        "status": "approved"
+      }
+    ],
+    "c": [
+      {
+        "source": "Print Magazine",
+        "headline": "The Daily Heller: Non-AI Words That We Can Treasure",
+        "summary": "Designer Bill Chien has built a website dedicated to collecting human-authored words and sayings that resist the flattening effect of generative language, treating them as objects worth preserving and celebrating. This quietly radical archiving project asks what it means to value human expression in an era when language itself is being industrialised.",
+        "url": "https://www.printmag.com/daily-heller/the-daily-heller-non-generative-words-that-we-can-treasure/",
+        "image": "https://i0.wp.com/www.printmag.com/wp-content/uploads/2026/12/6.png?resize=1000%2C615&quality=80&ssl=1",
+        "date": "11 Dec",
+        "status": "approved"
+      },
+      {
+        "source": "Creative Bloq",
+        "headline": "What if parents spoke like AI? This unsettling campaign shows us",
+        "summary": "This campaign uses the uncanny register of AI-generated language to defamiliarise human relationships, making visible how chatbot speech patterns feel when placed in intimate emotional contexts. It is a strong example of designers using AI aesthetics critically rather than instrumentally, turning the tool into the subject.",
+        "url": "https://www.creativebloq.com/news/what-if-parents-spoke-like-ai-this-unsettling-campaign-shows-us",
+        "image": "https://cdn.mos.cms.futurecdn.net/jESy9RG7y6zTHgDjrn35Kg-1920-80.jpg",
+        "date": "13 Dec",
+        "status": "approved",
+        "featured": true
+      }
+    ]
+  },
+  {
     "weekOf": "2026-12-07",
     "a": [
       {
