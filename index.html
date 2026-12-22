@@ -483,10 +483,12 @@ a { color: inherit; text-decoration: none; }
 
 const CONTENT_URL = './content.json';
 const ARCHIVE_URL = './archive.json';
+// Display order. Keys are the data keys in content.json / archive.json and
+// never change; only the order and the headings do.
 const STRANDS = [
   ['a', 'The Creative Industry & AI'],
-  ['b', 'The Environmental Impact of AI'],
-  ['c', 'The Creative Response to AI']
+  ['c', 'The Creative Response to AI'],
+  ['b', 'The Wider Impact of AI']
 ];
 
 async function getJSON(url) {

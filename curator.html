@@ -349,8 +349,8 @@ body {
         onkeydown="if(event.key==='Enter') addFromUrl()">
       <select id="add-strand" aria-label="Column">
         <option value="a">Creative Industry &amp; AI</option>
-        <option value="b">Environmental Impact of AI</option>
         <option value="c">Creative Response to AI</option>
+        <option value="b">Wider Impact of AI</option>
       </select>
       <button class="btn btn-fetch" id="btn-add" onclick="addFromUrl()">+ Add article</button>
     </div>
@@ -372,13 +372,13 @@ body {
       <span class="dot dot-a"></span>Creative Industry &amp; AI
       <span class="tab-count" id="count-a">0</span>
     </button>
-    <button class="strand-tab" data-strand="b" style="--strand-color: var(--c-strand-b)" onclick="switchTab('b',this)">
-      <span class="dot dot-b"></span>Environmental Impact of AI
-      <span class="tab-count" id="count-b">0</span>
-    </button>
     <button class="strand-tab" data-strand="c" style="--strand-color: var(--c-strand-c)" onclick="switchTab('c',this)">
       <span class="dot dot-c"></span>Creative Response to AI
       <span class="tab-count" id="count-c">0</span>
+    </button>
+    <button class="strand-tab" data-strand="b" style="--strand-color: var(--c-strand-b)" onclick="switchTab('b',this)">
+      <span class="dot dot-b"></span>Wider Impact of AI
+      <span class="tab-count" id="count-b">0</span>
     </button>
     <button class="strand-tab" data-strand="settings" style="--strand-color: var(--c-mid)" onclick="switchTab('settings',this)">
       ⚙ Settings
@@ -599,10 +599,10 @@ function showHeadlineStatus() {
 // ============================================================
 // MOVE — change which column a story sits in
 // ============================================================
-const STRANDS = [
+const STRANDS = [               // display order; keys are the data keys and never change
   ['a', 'Creative Industry &amp; AI'],
-  ['b', 'Environmental Impact of AI'],
   ['c', 'Creative Response to AI'],
+  ['b', 'Wider Impact of AI'],
 ];
 const strandName = k => (STRANDS.find(s => s[0] === k) || [, k])[1].replace('&amp;', '&');
 
@@ -865,13 +865,13 @@ Below is a list of real articles fetched live from RSS feeds. Your task is to:
 
 THE THREE STRANDS:
 
-A — AI & Creative Industry
+A — The Creative Industry & AI
 How AI tools are changing graphic design, motion design, illustration, branding, photography, and visual communication studios. NOT generic tech AI news unless it has a direct creative industry angle.
 
-B — Environmental Cost of AI
-Energy, water, and carbon footprint of AI infrastructure. Data centre resource consumption. The hidden cost of generative tools at scale.
+B — The Wider Impact of AI
+The effects of AI on society and the planet beyond the studio. Include a spread across: copyright and ownership of training data and outputs; law, regulation and government policy; safeguarding, deepfakes, misinformation and harm to people; labour, jobs and fair pay; bias and accessibility; and environmental cost (energy, water, carbon, data centres). Avoid filling this strand with data centre stories alone: if there are several, keep the strongest one and use the rest of the space for other issues.
 
-C — Creative Opposition (aim for 5 items — this is the most important strand)
+C — The Creative Response to AI (aim for 5 items — this is the most important strand)
 Artists, designers, illustrators, motion designers, writers critically engaging with or working against AI. Slow-tech, analogue practice, critical essays, conceptual projects interrogating AI aesthetics or labour.
 
 ARTICLES:
